@@ -1,10 +1,9 @@
 <div align="center">
 
-# Jose Serrano
+# José Serrano
 
-**Frontend & automation developer** · React · TypeScript · Python · AI agents
-
-Audiovisual background — I build tools that operate real systems.
+**Software developer — automation & AI agents**
+11 years in broadcast and audiovisual operations, building the tools that keep them running.
 
 </div>
 
@@ -12,22 +11,27 @@ Audiovisual background — I build tools that operate real systems.
 
 ### About
 
-I come from audiovisual production and design. Today I build software that runs real operations:
-control rooms, live broadcast workflows and network-attached AV systems. I care about state that
-tells the truth and interfaces that stay understandable under pressure.
+I spent 11 years running broadcast and audiovisual operations: live TV production, a 100+ screen
+digital signage estate, live horse-racing broadcasts and corporate events. Since 2022 I build the
+tools for that same operation — internal Python and Node.js utilities, the unified Linux network of
+the technical area, and the audiovisual control system the venue uses today.
 
-Vengo de la producción y el diseño audiovisual. Hoy construyo software que opera sistemas reales:
-salas de control, transmisiones en vivo e integraciones con APIs. Me importa que el estado no
-mienta y que la interfaz se entienda bajo presión.
+That is what I bring to software: I know what the operation needs, because I operated it.
+
+Vengo de 11 años de operación broadcast y audiovisual. Desde 2022 construyo las herramientas de esa
+misma operación: utilidades internas en Python y Node.js, la red Linux del área técnica y el sistema
+de control audiovisual que hoy se usa en el predio.
 
 ---
 
 ### Currently
 
-- 🎬 **Audiovisual systems** at Hipódromo Argentino de Palermo
-- 🧩 **Building** MCP tooling and agents with cited RAG over operational runbooks
-- 📍 Buenos Aires, Argentina
-- 💼 **Open to** frontend, internal-tools and automation roles
+- 🎬 **Operador Multimedia** at Hipódromo Argentino de Palermo (since 2022) — broadcast, signals,
+  digital signage and internal automation
+- 🧩 **Building** an MCP tool server with an agent over operational runbooks (personal project,
+  not published yet)
+- 📍 Ciudad Autónoma de Buenos Aires, Argentina
+- 💼 **Open to** AI engineering, automation and internal-tools roles
 
 ---
 
@@ -35,29 +39,49 @@ mienta y que la interfaz se entienda bajo presión.
 
 | Area | Tools |
 | --- | --- |
-| Frontend | React 18 · Vite · TypeScript · CSS Modules |
-| Backend | Node · Express · SSE · Python |
-| Data & AI | SQLite · lowdb · LangGraph · MCP · embeddings / RAG |
-| Tooling | pnpm · Vitest · Docker · GitHub Actions |
+| Languages | Python · JavaScript / TypeScript · SQL · HTML / CSS |
+| Frontend | React · Vite · CSS Modules |
+| Backend & data | Node.js · Express · REST APIs · SQLite · PostgreSQL · MySQL |
+| Infrastructure | Linux (Ubuntu / Debian) · Docker · LAN/WAN · SSH · system monitoring |
+| AI-assisted development | Claude Code · OpenCode · Codex (build and verification workflow) |
+| Broadcast & AV | OBS Studio · vMix · NDI · Dante · Blackmagic · YouTube Live · MagicInfo / NovaStar |
 
 ---
 
 ### Featured projects
 
-**[SportBar Unified](https://github.com/josersb/Sportbar-Public)** — Audiovisual control for sport
-bars: HDMI-over-IP matrix routing, zone audio and presets, coordinated by an Express state broker
-that is the single write path to the hardware, with server-side reconciliation against the real
-state of the devices.
+**[SportBar Unified](https://github.com/josersb/Sportbar-Public)** — Audiovisual control system in
+production: routes HDMI-over-IP sources to 40+ destinations (26 TVs, video walls, TVRACK and zones),
+with 3 independent audio zones and 5 presets. An Express state broker is the single write path to the
+hardware, persists in lowdb and broadcasts state over SSE; a reconciler keeps the desired state and
+the real device state aligned.
 
 `React 18 · Vite · Express · lowdb · SSE · Vitest`
 
-**[El Recetario](https://github.com/josersb/El-recetario)** — Responsive recipe site built end to
-end: semantic HTML, custom CSS and vanilla JavaScript with a mobile-first layout.
+**[El Recetario](https://github.com/josersb/El-recetario)** — Frontend sample: responsive recipe site
+built end to end with semantic HTML, custom CSS and vanilla JavaScript, mobile-first.
 
 `HTML · CSS · JavaScript`
 
 ---
 
+### Background
+
+**Operador Multimedia** — Hipódromo Argentino de Palermo (2022 – present)
+Built the internal network that unified servers, racks and critical workstations; recovered and
+upgraded the Linux digital-signage servers behind the venue's internal advertising; automated
+monitoring, reporting and content distribution with Python, Node.js and OBS Studio.
+
+**Coordinador de Producción** — TV Puerto (2013 – 2019)
+Led technical and production teams; directed audiovisual production for the documentary record of a
+PDVSA refinery expansion; coordinated production services with public institutions and corporate
+clients.
+
+**Técnico Superior Universitario en Informática** — IUPTJAA (2014 – 2017)
+
+---
+
 ### Contact
 
-[LinkedIn](https://www.linkedin.com/in/joseserrano-ve/) · Buenos Aires, Argentina
+[LinkedIn](https://www.linkedin.com/in/joseserrano-ve/) · serranojose.ar@gmail.com · Buenos Aires, Argentina
+Español nativo · inglés técnico escrito
