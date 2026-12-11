@@ -28,8 +28,8 @@ de control audiovisual que hoy se usa en el predio.
 
 - 🎬 **Operador Multimedia** at Hipódromo Argentino de Palermo (since 2022) — broadcast, signals,
   digital signage and internal automation
-- 🧩 **Building** an MCP tool server with an agent over operational runbooks (personal project,
-  not published yet)
+- 🧩 **Shipped** [ops-copilot](https://github.com/josersb/ops-copilot) — MCP tool server + agent
+  with cited retrieval over an operations runbook
 - 📍 Ciudad Autónoma de Buenos Aires, Argentina
 - 💼 **Open to** AI engineering, automation and internal-tools roles
 
@@ -49,6 +49,13 @@ de control audiovisual que hoy se usa en el predio.
 ---
 
 ### Featured projects
+
+**[ops-copilot](https://github.com/josersb/ops-copilot)** — MCP tool server, LangGraph agent and a
+cited retrieval pipeline over an operations runbook: the agent answers procedure questions, reads
+asset state from a read-only SQLite inventory and can only *propose* an incident. Synthetic data,
+5 evaluation cases and 39 offline tests.
+
+`Python · MCP · LangGraph · sqlite-vec · pytest`
 
 **[SportBar Unified](https://github.com/josersb/Sportbar-Public)** — Audiovisual control system in
 production: routes HDMI-over-IP sources to 40+ destinations (26 TVs, video walls, TVRACK and zones),
