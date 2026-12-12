@@ -11,8 +11,8 @@
 
 ### About
 
-I spent 11 years running broadcast and audiovisual operations: live TV production, a 100+ screen
-digital signage estate, live horse-racing broadcasts and corporate events. Since 2022 I build the
+I spent 11 years running broadcast and audiovisual operations: live TV production, a 200+ device
+audiovisual estate, live horse-racing broadcasts and corporate events. Since 2022 I build the
 tools for that same operation — internal Node.js and Python utilities, the unified Linux network of
 the technical area, and the audiovisual control system the venue uses today.
 
