@@ -13,13 +13,13 @@
 
 I spent 11 years running broadcast and audiovisual operations: live TV production, a 100+ screen
 digital signage estate, live horse-racing broadcasts and corporate events. Since 2022 I build the
-tools for that same operation — internal Python and Node.js utilities, the unified Linux network of
+tools for that same operation — internal Node.js and Python utilities, the unified Linux network of
 the technical area, and the audiovisual control system the venue uses today.
 
 That is what I bring to software: I know what the operation needs, because I operated it.
 
 Vengo de 11 años de operación broadcast y audiovisual. Desde 2022 construyo las herramientas de esa
-misma operación: utilidades internas en Python y Node.js, la red Linux del área técnica y el sistema
+misma operación: utilidades internas en Node.js y Python, la red Linux del área técnica y el sistema
 de control audiovisual que hoy se usa en el predio.
 
 ---
@@ -39,7 +39,7 @@ de control audiovisual que hoy se usa en el predio.
 
 | Area | Tools |
 | --- | --- |
-| Languages | Python · JavaScript / TypeScript · SQL · HTML / CSS |
+| Languages | JavaScript / TypeScript · Python · SQL · HTML / CSS |
 | Frontend | React · Vite · CSS Modules |
 | Backend & data | Node.js · Express · REST APIs · SQLite · PostgreSQL · MySQL |
 | Infrastructure | Linux (Ubuntu / Debian) · Docker · LAN/WAN · SSH · system monitoring |
@@ -77,7 +77,7 @@ built end to end with semantic HTML, custom CSS and vanilla JavaScript, mobile-f
 **Operador Multimedia** — Hipódromo Argentino de Palermo (2022 – present)
 Built the internal network that unified servers, racks and critical workstations; recovered and
 upgraded the Linux digital-signage servers behind the venue's internal advertising; automated
-monitoring, reporting and content distribution with Python, Node.js and OBS Studio.
+monitoring, reporting and content distribution with Node.js, Python and OBS Studio.
 
 **Coordinador de Producción** — TV Puerto (2013 – 2019)
 Led technical and production teams; directed audiovisual production for the documentary record of a
@@ -91,4 +91,3 @@ clients.
 ### Contact
 
 [LinkedIn](https://www.linkedin.com/in/joseserrano-ve/) · serranojose.ar@gmail.com · Buenos Aires, Argentina
-Español nativo · inglés técnico escrito
